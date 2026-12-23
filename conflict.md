@@ -1,1 +1,1 @@
-Sword damage: 10
+Sword damage: 15
